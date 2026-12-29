@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /pages/crm.html
+Disallow: /pages/game.html
 
 Sitemap: https://bindutara.com/sitemap.xml
-
-
